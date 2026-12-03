@@ -652,7 +652,7 @@ export default function AdminPaymentsPage() {
                         >
                           <Eye />
                         </Button>
-                        {/* <Button
+                        <Button
                           type="button"
                           size="icon-sm"
                           variant="outline"
@@ -679,7 +679,7 @@ export default function AdminPaymentsPage() {
                           }}
                         >
                           <Ban />
-                        </Button> */}
+                        </Button>
                       </div>
                     </TableCell>
                   </TableRow>
